@@ -2,7 +2,7 @@
   "item": {
     "id": "979898148896",
     "restype": "watchface",
-    "name": "『繁』系列表盘（适用于手环pro）",
+    "name": "『繁』系列（手环pro）",
     "description": "方寸藏潮韵，卡页载时光\n卡片版式表盘，时间、日期、电量布局简洁\n如需了解更多表盘详细，请点击上方链接",
     "preview": [
       "media/1000136874.webp",
@@ -34,12 +34,12 @@
   "downloads": {
     "xmb10p": {
       "version": "1.0.0",
-      "file_name": "downloads/繁系列-绝区零 10pro 2弹 预览版.bin",
+      "file_name": "downloads/繁系列-绝区零 10pro 2弹.bin",
       "versionCode": 65536
     },
     "xmb9p": {
       "version": "1.0.0",
-      "file_name": "downloads/繁系列-绝区零 9pro 2弹预览版.bin",
+      "file_name": "downloads/繁系列-绝区零 9pro 2弹.bin",
       "versionCode": 65536
     }
   },
